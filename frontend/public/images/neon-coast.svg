@@ -1,0 +1,22 @@
+<svg width="800" height="960" viewBox="0 0 800 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="960" fill="url(#bg)"/>
+  <circle cx="626" cy="136" r="162" fill="#FFF1CA" fill-opacity="0.75"/>
+  <circle cx="158" cy="224" r="124" fill="#D8F0F7" fill-opacity="0.72"/>
+  <ellipse cx="404" cy="786" rx="174" ry="34" fill="#426070" fill-opacity="0.24"/>
+  <rect x="202" y="188" width="396" height="550" rx="122" fill="url(#bottle)"/>
+  <rect x="274" y="132" width="252" height="120" rx="48" fill="#F5EFE4"/>
+  <rect x="308" y="58" width="184" height="120" rx="30" fill="#18324C"/>
+  <text x="400" y="438" text-anchor="middle" fill="#2D5167" font-size="56" font-family="Georgia">Neon</text>
+  <text x="400" y="496" text-anchor="middle" fill="#557282" font-size="36" font-family="Arial">Coast</text>
+  <text x="400" y="558" text-anchor="middle" fill="#557282" font-size="20" font-family="Arial">Veloura</text>
+  <defs>
+    <linearGradient id="bg" x1="88" y1="66" x2="732" y2="904" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E8F3F6"/>
+      <stop offset="1" stop-color="#D2C2A8"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="400" y1="188" x2="400" y2="738" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E7F2F6"/>
+      <stop offset="1" stop-color="#C1D9E7"/>
+    </linearGradient>
+  </defs>
+</svg>
